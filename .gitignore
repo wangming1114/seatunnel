@@ -1,5 +1,6 @@
 # Package Files #
 *.jar
+!/lib-jdbc/*.jar
 *.class
 *.zip
 *.tar.gz
